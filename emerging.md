@@ -73,6 +73,7 @@ No entries yet.
 
 ### Collections and Other
 
+- [After All Taxes](https://afteralltaxes.com/) - Calculates U.S. take-home pay per paycheck for 2026, with federal income tax withheld by IRS Publication 15-T, Social Security, Medicare, and full state and local withholding for Florida, Massachusetts, Minnesota, Missouri, and New York, including New York City and Yonkers resident tax and state paid-leave and disability contributions; other states get federal taxes only. Also has overtime, bonus, and raise calculators, each citing its sources. `Web` `US` · **Price:** Free; optional pass US$4.99 for 30 days or US$29 for 1 year, one-time · **License:** Proprietary.
 - [Altyst Calculators](https://altyst.ai/tools) - Calculates net operating income, commercial loan proceeds against loan-to-value, minimum DSCR and minimum debt yield at once, cap rate, DSCR, cash-on-cash return, gross rent multiplier, and break-even occupancy for income property. `Web` · **Price:** Free · **License:** Proprietary.
 - [CalcSolver India](https://calcsolver.in/) - Calculates loan EMI, SIP investment projections, GST, and Indian income-tax estimates, with formulas, worked examples, and Indian digit grouping. `Web` `IN` · **Price:** Free · **License:** Proprietary.
 - [CalculatorVillage](https://calculatorvillage.com/) - Collects calculators for finance, health, mathematics, construction, and everyday tasks, with documented methods and worked examples. `Web` · **Price:** Free · **License:** Proprietary.
