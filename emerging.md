@@ -64,6 +64,7 @@ No entries yet.
 
 ### LLM Cost Calculators
 
+- [AI API Token & Prompt Caching Cost Calculator](https://jwrkh0943-ctrl.github.io/aicalc/ai-api-token-cost-calculator.html) - Prices a monthly bill for 19 OpenAI, Anthropic and Google models from request count, a re-sent system prompt, cache hit rate and output volume, with cache writes, cache reads, the batch tier and a caching break-even. `Web` · **Price:** Free · **License:** No license specified · **Source:** [GitHub](https://github.com/jwrkh0943-ctrl/aicalc).
 - [Curlscape LLM Pricing Calculator](https://curlscape.com/tools/llm-pricing-calculator) - Compares API and self-hosted LLM costs using token volume, input-output ratio, GPU capacity, setup costs, and operations overhead. `Web` · **Price:** Free · **License:** Proprietary.
 - [LLM Gateway Token Cost Calculator](https://llmgateway.io/token-cost-calculator) - Counts pasted prompts in the browser or accepts token volumes and request counts, then compares costs across more than 200 models. `Web` · **Price:** Free · **License:** Proprietary.
 
