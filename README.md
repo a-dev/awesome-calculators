@@ -141,6 +141,7 @@ Applications that pass basic hands-on checks but need more evidence for a main-l
 - [Omni Calculator](https://www.omnicalculator.com/) - Organizes nearly 3,900 expert-reviewed calculators across science, finance, health, construction, conversion, sports, and everyday life. `Web` `Android` · **Price:** Free · **License:** Proprietary.
 - [PhotoPills](https://www.photopills.com/calculators) - Plans photography with exposure, depth-of-field, field-of-view, timelapse, star-trail, spot-stars, and celestial-position calculators. `iOS` `iPadOS` `Android` · **Price:** US$10.99 one-time · **License:** Proprietary.
 - [timeanddate.com Calculators](https://www.timeanddate.com/date/) - Handles dates, durations, business days, time zones, meetings, week numbers, astronomy, and distances with documented edge cases. `Web` · **Price:** Free with advertising · **License:** Proprietary.
+- [EarlyRetireLab](https://earlyretirelab.com) - Collects interactive calculators for Coast FIRE, Barista FIRE, multi-account tax-bucket withdrawals, and 5-year Roth conversion ladders with transparent formulas. `Web` · **Price:** Free · **License:** Proprietary.
 
 [Explore emerging calculators in this category](emerging.md#collections-and-other).
 
