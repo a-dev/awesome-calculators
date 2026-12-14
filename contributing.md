@@ -31,6 +31,8 @@ For mature applications that are no longer maintained but still work, please sug
 
 Paid calculator applications can qualify. The standalone-value requirement concerns dependence on a separate promoted product or service. Advertising or affiliate funding does not automatically exclude an application, but the calculator itself must offer enough value to recommend it without the sales pitch.
 
+Tax, payroll, and legal calculators that depend on local rules must cite their official sources and show when their rates or rules were last checked. We usually list one calculator per region and topic, such as one U.S. paycheck calculator. A new submission for a region and topic that is already covered must clearly improve on the existing entry, for example with better sources, wider coverage, or clearer methods.
+
 ## Choosing a list
 
 Maintainers decide which list fits each application based on the available evidence.
@@ -87,7 +89,7 @@ The optional **Source** link can point to publicly available code even if it is 
 
 ### Platforms and region
 
-Available platform labels include `Web`, `macOS`, `Windows`, `Linux`, `iOS`, `iPadOS`, `Android`, `Browser extension`, and `CLI`. Add a region label such as `US` or `UK` when formulas depend on local rules.
+Available platform labels include `Web`, `macOS`, `Windows`, `Linux`, `iOS`, `iPadOS`, `Android`, `Browser extension`, and `CLI`. When formulas depend on local rules, put the country's GitHub flag shortcode before the application name, such as `- :us: [Name](https://example.com/) - ...`. Use `:us:` for the United States, `:gb:` for the United Kingdom, and the [GitHub shortcode](https://github.com/ikatyang/emoji-cheat-sheet#country-flag) for other countries, such as `:india:` or `:mexico:`.
 
 ### Description and links
 
