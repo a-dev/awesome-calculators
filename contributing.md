@@ -89,7 +89,7 @@ The optional **Source** link can point to publicly available code even if it is 
 
 ### Platforms and region
 
-Available platform labels include `Web`, `macOS`, `Windows`, `Linux`, `iOS`, `iPadOS`, `Android`, `Browser extension`, and `CLI`. When formulas depend on local rules, put the country's GitHub flag shortcode before the application name, such as `- :us: [Name](https://example.com/) - ...`. Use `:us:` for the United States, `:gb:` for the United Kingdom, and the [GitHub shortcode](https://github.com/ikatyang/emoji-cheat-sheet#country-flag) for other countries, such as `:india:` or `:mexico:`.
+Available platform labels include `Web`, `macOS`, `Windows`, `Linux`, `iOS`, `iPadOS`, `Android`, `Browser extension`, and `CLI`. When formulas depend on local rules, put the country's GitHub flag shortcode before the application name, such as `- :us: [Name](https://example.com/) - ...`. Use `:us:` for the United States, `:gb:` for the United Kingdom, and the [GitHub shortcode](https://github.com/ikatyang/emoji-cheat-sheet#country-flag) for other countries, such as `:india:` or `:mexico:`. Don't add a flag only because a calculator uses one country's units or currency.
 
 ### Description and links
 
