@@ -14,7 +14,7 @@ We include applications that:
 
 - Accept input and calculate results as a main function.
 - Provide useful calculations in their own right, with results users can apply without buying a separate product or service promoted by the publisher.
-- Work, have documentation, and offer an English interface.
+- Work, have documentation, and offer an English interface, unless they are flagged as country-specific (see below).
 - Have a reason to recommend them, such as a useful purpose, a distinctive capability, an authoritative source, popularity, or a strong open-source implementation.
 - Have official pages that confirm their platforms, pricing, license, and source availability.
 - Are tools people can use directly on the web, desktop, or mobile, or through a browser extension, built-in feature, launcher, or command line.
@@ -30,6 +30,10 @@ Please leave out:
 For mature applications that are no longer maintained but still work, please suggest [`unmaintained.md`](unmaintained.md).
 
 Paid calculator applications can qualify. The standalone-value requirement concerns dependence on a separate promoted product or service. Advertising or affiliate funding does not automatically exclude an application, but the calculator itself must offer enough value to recommend it without the sales pitch.
+
+Tax, payroll, and legal calculators that depend on local rules must cite their official sources and show when their rates or rules were last checked. We usually list one calculator per region and topic, such as one U.S. paycheck calculator. A new submission for a region and topic that is already covered must clearly improve on the existing entry, for example with better sources, wider coverage, or clearer methods.
+
+Country-specific calculators don't need an English interface. If a calculator has no English interface, name its languages in the description. In the pull request, give one worked example in English so maintainers can check the results.
 
 ## Choosing a list
 
@@ -87,7 +91,7 @@ The optional **Source** link can point to publicly available code even if it is 
 
 ### Platforms and region
 
-Available platform labels include `Web`, `macOS`, `Windows`, `Linux`, `iOS`, `iPadOS`, `Android`, `Browser extension`, and `CLI`. Add a region label such as `US` or `UK` when formulas depend on local rules.
+Available platform labels include `Web`, `macOS`, `Windows`, `Linux`, `iOS`, `iPadOS`, `Android`, `Browser extension`, and `CLI`. When formulas depend on local rules, put the country's GitHub flag shortcode before the application name, such as `- :us: [Name](https://example.com/) - ...`. Use `:us:` for the United States, `:gb:` for the United Kingdom, and the [GitHub shortcode](https://github.com/ikatyang/emoji-cheat-sheet#country-flag) for other countries, such as `:india:` or `:mexico:`. Don't add a flag only because a calculator uses one country's units or currency.
 
 ### Description and links
 
