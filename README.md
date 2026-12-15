@@ -95,15 +95,15 @@ Applications that pass basic hands-on checks but need more evidence for a main-l
 
 ### Health and Fitness
 
-- [ACC CVD Risk Estimator Plus](https://tools.acc.org/CVD-Risk-Estimator-Plus/) - Estimates ASCVD risk with Pooled Cohort and AHA PREVENT equations and explores potential therapy effects. `Web` `US` · **Price:** Free · **License:** Proprietary.
+- :us: [ACC CVD Risk Estimator Plus](https://tools.acc.org/CVD-Risk-Estimator-Plus/) - Estimates ASCVD risk with Pooled Cohort and AHA PREVENT equations and explores potential therapy effects. `Web` · **Price:** Free · **License:** Proprietary.
 - [Calculate by QxMD](https://qxmd.com/calculate) - Provides more than 400 evidence-based medical calculators and clinical decision-support tools. `Web` `iOS` `iPadOS` `Android` · **Price:** Free · **License:** Proprietary.
-- [CDC BMI Calculators](https://www.cdc.gov/bmi/adult-calculator/index.html) - Official adult and child BMI calculators, with BMI-for-age guidance. `Web` `US` · **Price:** Free · **License:** Proprietary.
+- :us: [CDC BMI Calculators](https://www.cdc.gov/bmi/adult-calculator/index.html) - Official adult and child BMI calculators, with BMI-for-age guidance. `Web` · **Price:** Free · **License:** Proprietary.
 - [Concept2 Training Calculators](https://www.concept2.com/training/pace-calculator) - Converts pace, watts, distance, VO₂ max, and weight adjustment for rowing, skiing, and cycling ergometers. `Web` · **Price:** Free · **License:** Proprietary.
 - [MDCalc](https://www.mdcalc.com/) - Collects physician-authored point-of-care equations, clinical scores, guidelines, and decision tools. `Web` `iOS` `iPadOS` `Android` · **Price:** Free · **License:** Proprietary.
-- [NHS BMI Calculator](https://www.nhs.uk/health-assessment-tools/calculate-your-body-mass-index/) - Interprets adult and child BMI, with guidance that takes account of age, sex, activity level, and ethnicity where relevant. `Web` `UK` · **Price:** Free · **License:** Proprietary.
-- [NHS Heart Age Calculator](https://www.nhs.uk/health-assessment-tools/calculate-your-heart-age) - Compares heart age with chronological age for eligible adults and suggests ways to reduce risk. `Web` `UK` · **Price:** Free · **License:** GPL-3.0 · **Source:** [GitHub](https://github.com/BritCardSoc/JBS3Risk).
+- :gb: [NHS BMI Calculator](https://www.nhs.uk/health-assessment-tools/calculate-your-body-mass-index/) - Interprets adult and child BMI, with guidance that takes account of age, sex, activity level, and ethnicity where relevant. `Web` · **Price:** Free · **License:** Proprietary.
+- :gb: [NHS Heart Age Calculator](https://www.nhs.uk/health-assessment-tools/calculate-your-heart-age) - Compares heart age with chronological age for eligible adults and suggests ways to reduce risk. `Web` · **Price:** Free · **License:** GPL-3.0 · **Source:** [GitHub](https://github.com/BritCardSoc/JBS3Risk).
 - [NIDDK Body Weight Planner](https://www.niddk.nih.gov/bwp) - Models how changes in calories and physical activity affect the time needed to reach and maintain an adult weight goal. `Web` · **Price:** Free · **License:** Proprietary.
-- [PediTools](https://www.peditools.org/) - Provides pediatric growth, bilirubin, gestational-age, parenteral-nutrition, blood-pressure, and critical-care calculators. `Web` `US` · **Price:** Free · **License:** Proprietary.
+- :us: [PediTools](https://www.peditools.org/) - Provides pediatric growth, bilirubin, gestational-age, parenteral-nutrition, blood-pressure, and critical-care calculators. `Web` · **Price:** Free · **License:** Proprietary.
 
 [Explore emerging calculators in this category](emerging.md#health-and-fitness).
 

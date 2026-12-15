@@ -27,12 +27,12 @@ for (const [filename, document] of documents) {
 			section = slug(heading[1]);
 			entries.set(section, []);
 		}
-		if (!line.startsWith('- [') || !line.includes(' · **Price:**')) continue;
+		if (!/^- (?::[a-z_]+: )?\[/.test(line) || !line.includes(' · **Price:**')) continue;
 		const location = `${filename}:${index + 1}`;
-		const entry = /^- \[(.+?)\]\((https?:\/\/\S+)\) - (.+) · \*\*Price:\*\* (.+) · \*\*License:\*\* (.+)\.$/.exec(line);
+		const entry = /^- (?::[a-z_]+: )?\[(.+?)\]\((https?:\/\/\S+)\) - (.+) · \*\*Price:\*\* (.+) · \*\*License:\*\* (.+)\.$/.exec(line);
 		assert.ok(entry, `${location}: use the documented entry format.`);
 		const [, name, url] = entry;
-		const plain = line.replace(/^- \[.+?\]\(https?:\/\/\S+\) - /, '')
+		const plain = line.replace(/^- (?::[a-z_]+: )?\[.+?\]\(https?:\/\/\S+\) - /, '')
 			.replace(/ · \*\*Source:\*\* \[[^\]]+\]\(https?:\/\/\S+\)/, '');
 		assert.ok(!/\[[^\]]*\](?:\(|\[)|<\/?a\b|https?:\/\//i.test(plain),
 			`${location}: link only the application name and optional Source field.`);
