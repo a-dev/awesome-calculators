@@ -78,6 +78,7 @@ No entries yet.
 ### Collections and Other
 
 - [Altyst Calculators](https://altyst.ai/tools) - Calculates net operating income, commercial loan proceeds against loan-to-value, minimum DSCR and minimum debt yield at once, cap rate, DSCR, cash-on-cash return, gross rent multiplier, and break-even occupancy for income property. `Web` · **Price:** Free · **License:** Proprietary.
+- [Bundle assembly ceiling](https://kit.chcbz.net/tools/bundle-build-capacity/) - Calculates how many complete kits can be assembled from component stock and lists every component tied for the lowest capacity. `Web` · **Price:** Free · **License:** MIT · **Source:** [GitHub](https://github.com/chcbz/kit).
 - :india: [CalcSolver India](https://calcsolver.in/) - Calculates loan EMI, SIP investment projections, GST, and Indian income-tax estimates, with formulas, worked examples, and Indian digit grouping. `Web` · **Price:** Free · **License:** Proprietary.
 - [Calculora](https://calculora.net/) - Groups more than 300 calculators across finance, health, mathematics, physics, conversion, and developer topics, each with its formula, assumptions, and cited sources. `Web` · **Price:** Free · **License:** Proprietary.
 - [CrossCalc](https://crosscalc.com/) - Calculates gametes, Punnett squares, and genotype and phenotype ratios for monohybrid, dihybrid, and trihybrid crosses, plus an X-linked cat coat-color calculator. `Web` · **Price:** Free · **License:** Proprietary.
