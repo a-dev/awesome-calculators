@@ -134,6 +134,7 @@ Applications that pass basic hands-on checks but need more evidence for a main-l
 
 ### Collections and Other
 
+- [CalcFirst](https://calcfirst.com/) - Collects 30 browser calculators for home-project costs, US tax and finance, healthcare, and everyday estimates with no sign-up. `Web` · **Price:** Free · **License:** Proprietary.
 - [Calculator.net](https://www.calculator.net/) - Collects roughly 200 in-house calculators across finance, health, mathematics, statistics, construction, dates, and conversions. `Web` · **Price:** Free with advertising · **License:** Proprietary.
 - [Libre Calculator](https://librecalculator.com/) - Collects about 70 calculators for math, finance, health, cooking, and construction, each showing the steps behind its answer with a diagram and a short lesson. `Web` `Windows` `macOS` `Linux` · **Price:** Free · **License:** MIT · **Source:** [GitHub](https://github.com/tonyzedginidze/librecalculator).
 - [Omni Calculator](https://www.omnicalculator.com/) - Organizes nearly 3,900 expert-reviewed calculators across science, finance, health, construction, conversion, sports, and everyday life. `Web` `Android` · **Price:** Free · **License:** Proprietary.
