@@ -46,6 +46,7 @@ No entries yet.
 
 ### Engineering and Construction
 
+- [BulkCalc](https://bulkcalc.org/) - Estimates cubic yards, US tonnage, retail bag counts, and waste allowances across 42 construction and landscaping calculators including ASTM C90 cinder blocks, Sonotube concrete piers, post-hole footings, driveway gravel, topsoil, mulch, and log board feet, with ad-free embeddable widgets. `Web` · **Price:** Free with advertising · **License:** Proprietary.
 - :gb: [ComplyOnSite HAVS and Noise Calculators](https://complyonsite.com/tools) - Calculates daily and weekly hand-arm vibration and workplace noise exposure against UK HSE action and limit values. `Web` · **Price:** Free · **License:** Proprietary.
 - [Concrete Estimator Hub](https://concreteestimatorhub.com/) - Estimates slab, footing, post-hole, bag, and ready-mix quantities, and compares bag counts, delivered yardage, and project worksheet totals. `Web` · **Price:** Free; US$9.90/month for Pro with PDF reports and unlimited projects · **License:** Proprietary.
 - [DuctCFM](https://ductcfm.com/) - Calculates round and rectangular HVAC duct sizes from airflow (CFM), friction rate, and duct material using ASHRAE equal-friction Darcy-Weisbach math and Huebscher equivalence, alongside room BTU, AC tonnage, and mini-split sizing calculators. `Web` · **Price:** Free · **License:** Proprietary.
