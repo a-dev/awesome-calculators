@@ -70,6 +70,7 @@ No entries yet.
 
 - [Curlscape LLM Pricing Calculator](https://curlscape.com/tools/llm-pricing-calculator) - Compares API and self-hosted LLM costs using token volume, input-output ratio, GPU capacity, setup costs, and operations overhead. `Web` · **Price:** Free · **License:** Proprietary.
 - [LLM Gateway Token Cost Calculator](https://llmgateway.io/token-cost-calculator) - Counts pasted prompts in the browser or accepts token volumes and request counts, then compares costs across more than 200 models. `Web` · **Price:** Free · **License:** Proprietary.
+- [MeetNewAI LLM API Cost Calculator](https://meetnewai.com/models/api-cost-calculator) - Compares monthly API costs at different cached input shares and exports the workload, dated rates, and estimates as Markdown. `Web` · **Price:** Free · **License:** Proprietary.
 
 ### Conversion
 
