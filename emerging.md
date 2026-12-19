@@ -77,6 +77,7 @@ No entries yet.
 
 ### Collections and Other
 
+- :canada: [Acquill Salary vs Dividend Calculator](https://acquill.com/free-tools/salary-vs-dividend) - Compares all salary, all dividends, and the mix that leaves the most cash for the owner-manager of a Canadian corporation, with corporate tax, CPP on both sides, and 2026 personal tax for every province except Quebec, citing CRA and provincial sources and showing when the rates were last checked. `Web` · **Price:** Free · **License:** Proprietary.
 - [Altyst Calculators](https://altyst.ai/tools) - Calculates net operating income, commercial loan proceeds against loan-to-value, minimum DSCR and minimum debt yield at once, cap rate, DSCR, cash-on-cash return, gross rent multiplier, and break-even occupancy for income property. `Web` · **Price:** Free · **License:** Proprietary.
 - :india: [CalcSolver India](https://calcsolver.in/) - Calculates loan EMI, SIP investment projections, GST, and Indian income-tax estimates, with formulas, worked examples, and Indian digit grouping. `Web` · **Price:** Free · **License:** Proprietary.
 - [Calculora](https://calculora.net/) - Groups more than 300 calculators across finance, health, mathematics, physics, conversion, and developer topics, each with its formula, assumptions, and cited sources. `Web` · **Price:** Free · **License:** Proprietary.
