@@ -46,7 +46,6 @@ No entries yet.
 
 ### Engineering and Construction
 
-- [Billsmith Calculators](https://billsmith.app/calculators/) - Estimates concrete, gravel, mulch, topsoil, paint, drywall, tile, flooring, roofing, decking, fencing, stair, and BTU quantities, and works out markup, margin, day rate, overtime, sales tax, UK VAT, and CIS deductions for trades. `Web` `US` `UK` · **Price:** Free · **License:** Proprietary.
 - [ComplyOnSite HAVS and Noise Calculators](https://complyonsite.com/tools) - Calculates daily and weekly hand-arm vibration and workplace noise exposure against UK HSE action and limit values. `Web` `UK` · **Price:** Free · **License:** Proprietary.
 - [Concrete Estimator Hub](https://concreteestimatorhub.com/) - Estimates slab, footing, post-hole, bag, and ready-mix quantities, and compares bag counts, delivered yardage, and project worksheet totals. `Web` `US` · **Price:** Free; US$9.90/month for Pro with PDF reports and unlimited projects · **License:** Proprietary.
 - [GravelCalc](https://www.gravelcalculate.com/) - Estimates cubic yards, tons, bags, and cost for gravel, sand, and stone from area, depth, material density, and waste allowance, with separate calculators for driveways, paver bases, and French drains. `Web` · **Price:** Free · **License:** Proprietary.
@@ -75,6 +74,7 @@ No entries yet.
 ### Collections and Other
 
 - [Altyst Calculators](https://altyst.ai/tools) - Calculates net operating income, commercial loan proceeds against loan-to-value, minimum DSCR and minimum debt yield at once, cap rate, DSCR, cash-on-cash return, gross rent multiplier, and break-even occupancy for income property. `Web` · **Price:** Free · **License:** Proprietary.
+- [Billsmith Calculators](https://billsmith.app/calculators/) - Estimates concrete, gravel, mulch, topsoil, paint, drywall, tile, flooring, roofing, decking, fencing, stair, and BTU quantities, plus markup and day-rate calculators and UK VAT and CIS deductions. `Web` `US` `UK` · **Price:** Free · **License:** Proprietary.
 - [CalcSolver India](https://calcsolver.in/) - Calculates loan EMI, SIP investment projections, GST, and Indian income-tax estimates, with formulas, worked examples, and Indian digit grouping. `Web` `IN` · **Price:** Free · **License:** Proprietary.
 - [CalculatorVillage](https://calculatorvillage.com/) - Collects calculators for finance, health, mathematics, construction, and everyday tasks, with documented methods and worked examples. `Web` · **Price:** Free · **License:** Proprietary.
 - [Calculora](https://calculora.net/) - Groups more than 300 calculators across finance, health, mathematics, physics, conversion, and developer topics, each with its formula, assumptions, and cited sources. `Web` · **Price:** Free · **License:** Proprietary.
