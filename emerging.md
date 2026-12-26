@@ -96,6 +96,7 @@ No entries yet.
 - [Stats Workbench](https://cn8t.com/) - Calculates descriptive statistics, hypothesis tests including t-tests, ANOVA, and chi-square, confidence intervals, and correlation in the browser, showing the formula and intermediate sums for each result. `Web` · **Price:** Free · **License:** Proprietary.
 - [The Audio Stuff Calculators](https://theaudiostuff.com/tools/) - Calculates headphone amplifier power, speaker wattage and SPL at the listening position, speaker cable resistance and damping factor, cable capacitance roll-off, room modes, porous acoustic panel absorption, and bit-depth loss from digital volume, in the browser. `Web` · **Price:** Free · **License:** Proprietary.
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - Calculates impermanent loss for a 50/50 liquidity pool against holding, profit and average cost basis across several buys with fees, and the buys and sells that return a portfolio to its target weights. `Web` · **Price:** Free · **License:** Proprietary.
+- [US Soccer Coaching License Pathway Guide](https://soccer-coaching-license-two.vercel.app/) - Answers three questions about your current license, team and goal, then calculates your next U.S. Soccer license step with its time and published fee range, including D ($300-$550), C ($1,300-$1,950) and B ($2,900-$3,695) total-cost pages and the January 1, 2027 pathway change. `Web` · **Price:** Free · **License:** Proprietary.
 
 ## Built-in, Search, and Launcher Calculators
 
