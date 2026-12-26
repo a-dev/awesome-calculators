@@ -76,6 +76,7 @@ No entries yet.
 - [Grams to Cups](https://gramstocups.io/) - Converts cooking weights to US cups by ingredient density across hundreds of pantry items. `Web` · **Price:** Free · **License:** Proprietary.
 
 ### Collections and Other
+- :us: [401kCalc](https://401kcalc.net/) - Models US 401(k) retirement balances, 2026 & 2027 IRS contribution limits, employer matching formulas, paycheck tax impact, and Roth vs Traditional comparisons. `Web` · **Price:** Free · **License:** Proprietary.
 
 - [Altyst Calculators](https://altyst.ai/tools) - Calculates net operating income, commercial loan proceeds against loan-to-value, minimum DSCR and minimum debt yield at once, cap rate, DSCR, cash-on-cash return, gross rent multiplier, and break-even occupancy for income property. `Web` · **Price:** Free · **License:** Proprietary.
 - :india: [CalcSolver India](https://calcsolver.in/) - Calculates loan EMI, SIP investment projections, GST, and Indian income-tax estimates, with formulas, worked examples, and Indian digit grouping. `Web` · **Price:** Free · **License:** Proprietary.
