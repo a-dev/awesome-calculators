@@ -44,6 +44,8 @@ No entries yet.
 
 ## Specialized Calculators
 
+ - [CryptoToolHub](https://huain12.github.io/cryptotoolhub/) - 51 free crypto calculators for profit, DCA, leverage, liquidation, staking and mining, plus live prices and news; no sign-up. `Web` · **Price:** Free · **Source:** [GitHub](https://github.com/huain12/cryptotoolhub)
+
 ### Engineering and Construction
 
 - :gb: [ComplyOnSite HAVS and Noise Calculators](https://complyonsite.com/tools) - Calculates daily and weekly hand-arm vibration and workplace noise exposure against UK HSE action and limit values. `Web` · **Price:** Free · **License:** Proprietary.
