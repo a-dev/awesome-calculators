@@ -96,6 +96,7 @@ No entries yet.
 - [Stats Workbench](https://cn8t.com/) - Calculates descriptive statistics, hypothesis tests including t-tests, ANOVA, and chi-square, confidence intervals, and correlation in the browser, showing the formula and intermediate sums for each result. `Web` · **Price:** Free · **License:** Proprietary.
 - [The Audio Stuff Calculators](https://theaudiostuff.com/tools/) - Calculates headphone amplifier power, speaker wattage and SPL at the listening position, speaker cable resistance and damping factor, cable capacitance roll-off, room modes, porous acoustic panel absorption, and bit-depth loss from digital volume, in the browser. `Web` · **Price:** Free · **License:** Proprietary.
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - Calculates impermanent loss for a 50/50 liquidity pool against holding, profit and average cost basis across several buys with fees, and the buys and sells that return a portfolio to its target weights. `Web` · **Price:** Free · **License:** Proprietary.
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) - Calculates Whatnot US seller commission by category and four-week sales tier (8% Standard in most categories, 4% for Coins), payment processing on the buyer total, payout, and the break-even sale price for a target payout. `Web` · **Price:** Free · **License:** Proprietary (source publicly readable at https://github.com/KEithwy1030/whatnot-fee-calculator, no license granted).
 
 ## Built-in, Search, and Launcher Calculators
 
