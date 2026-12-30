@@ -96,6 +96,7 @@ No entries yet.
 - [Stats Workbench](https://cn8t.com/) - Calculates descriptive statistics, hypothesis tests including t-tests, ANOVA, and chi-square, confidence intervals, and correlation in the browser, showing the formula and intermediate sums for each result. `Web` · **Price:** Free · **License:** Proprietary.
 - [The Audio Stuff Calculators](https://theaudiostuff.com/tools/) - Calculates headphone amplifier power, speaker wattage and SPL at the listening position, speaker cable resistance and damping factor, cable capacitance roll-off, room modes, porous acoustic panel absorption, and bit-depth loss from digital volume, in the browser. `Web` · **Price:** Free · **License:** Proprietary.
 - [TrueHold Calculators](https://www.truehold.xyz/calculators) - Calculates impermanent loss for a 50/50 liquidity pool against holding, profit and average cost basis across several buys with fees, and the buys and sells that return a portfolio to its target weights. `Web` · **Price:** Free · **License:** Proprietary.
+- :us: [Yearbound GPA Calculator](https://yearbound.org/homeschool-gpa-calculator) - Calculates each high school year's GPA and the cumulative GPA, weighted and unweighted, from course grades and credits, for homeschool transcripts. `Web` · **Price:** Free · **License:** MIT · **Source:** [GitHub](https://github.com/Year-bound/homeschool-gpa-calculator).
 
 ## Built-in, Search, and Launcher Calculators
 
