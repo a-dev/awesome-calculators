@@ -78,6 +78,7 @@ No entries yet.
 ### Collections and Other
 
 - [Altyst Calculators](https://altyst.ai/tools) - Calculates net operating income, commercial loan proceeds against loan-to-value, minimum DSCR and minimum debt yield at once, cap rate, DSCR, cash-on-cash return, gross rent multiplier, and break-even occupancy for income property. `Web` · **Price:** Free · **License:** Proprietary.
+- [CalcNest](https://calcnest.top/) - Collects 295 browser-based calculators and converters covering finance, health, math, dates, construction, and unit conversions, with formula explanations, worked examples, and 16 downloadable reference data tables. `Web` · **Price:** Free · **License:** Proprietary.
 - :india: [CalcSolver India](https://calcsolver.in/) - Calculates loan EMI, SIP investment projections, GST, and Indian income-tax estimates, with formulas, worked examples, and Indian digit grouping. `Web` · **Price:** Free · **License:** Proprietary.
 - [Calculora](https://calculora.net/) - Groups more than 300 calculators across finance, health, mathematics, physics, conversion, and developer topics, each with its formula, assumptions, and cited sources. `Web` · **Price:** Free · **License:** Proprietary.
 - [CrossCalc](https://crosscalc.com/) - Calculates gametes, Punnett squares, and genotype and phenotype ratios for monohybrid, dihybrid, and trihybrid crosses, plus an X-linked cat coat-color calculator. `Web` · **Price:** Free · **License:** Proprietary.
