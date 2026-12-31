@@ -60,6 +60,7 @@ No entries yet.
 
 - :us: [Army Fitness Test Calculator](https://www.armyfitnesstestcalculator.com/) - Scores the five Army Fitness Test events against the June 2025 scoring tables for general and combat standards, with calculators for alternate events and body fat. `Web` · **Price:** Free · **License:** Proprietary.
 - [MyPetMath](https://www.mypetmath.com/) - Calculates dog and cat age, pregnancy, calories, feeding amounts, and chocolate toxicity from published veterinary formulas, and shows the formula and source with each result. `Web` · **Price:** Free · **License:** Proprietary.
+- [SipCalcs](https://sipcalcs.com/) - Calculates calories, sugar, caffeine and macros for Starbucks drinks and food, with size and ingredient customisation and order totals. Web · Price: Free · License: Proprietary.
 - [Yuan Doctor](https://www.yuandoctor.com/en/tools) - Computes bedside clinical scores and guideline thresholds in the browser, showing the strata, stated limitations, and source reference beside each result. `Web` · **Price:** Free; some research Labs tools are paid · **License:** Proprietary.
 
 ### Developer Tools
