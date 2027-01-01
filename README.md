@@ -111,6 +111,7 @@ Applications that pass basic hands-on checks but need more evidence for a main-l
 - [CyberChef](https://gchq.github.io/CyberChef/) - Composes hundreds of encoding, compression, cryptographic, hashing, bitwise, and numeric operations client-side. `Web` `Self-hosted` · **Price:** Free · **License:** Apache-2.0 · **Source:** [GitHub](https://github.com/gchq/CyberChef).
 - [DevToys](https://devtoys.app/) - Offline base and date converters, encoders, hashes, checksums, formatters, generators, and testers in one application. `Windows` `macOS` `Linux` · **Price:** Free · **License:** MIT · **Source:** [GitHub](https://github.com/DevToys-app/DevToys).
 - [Hexa](https://hexa.skushagra.com/) - Keeps hexadecimal, decimal, octal, and binary values in sync and handles bitwise calculations, all from the menu bar. `macOS` · **Price:** Free · **License:** MIT · **Source:** [GitHub](https://github.com/improvim/hexa).
+- [BloxPayout 3-in-1 Robux & DevEx Calculator](https://bloxpayout.com/tools/robux-calculator) - Computes Roblox 30% Marketplace tax (forward/reverse), +25% web Gift Card bonus, and 2027 3-tier DevEx payouts using exact integer math. `Web` · **Price:** Free · **License:** MIT ([robux-tax-and-devex-math](https://www.npmjs.com/package/robux-tax-and-devex-math)).
 
 ### LLM Cost Calculators
 
