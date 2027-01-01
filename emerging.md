@@ -73,6 +73,7 @@ No entries yet.
 
 ### Conversion
 
+- [Cent to Square Feet Calculator](https://centtosquarefeet.online/) - Converts Indian land area units including cent, square feet, square yards (Gaj) and ground, with plot diagrams and a conversion chart. `Web` · **Price:** Free · **License:** Proprietary.
 - [Grams to Cups](https://gramstocups.io/) - Converts cooking weights to US cups by ingredient density across hundreds of pantry items. `Web` · **Price:** Free · **License:** Proprietary.
 
 ### Collections and Other
