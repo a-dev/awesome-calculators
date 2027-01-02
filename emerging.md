@@ -74,6 +74,7 @@ No entries yet.
 ### Conversion
 
 - [Grams to Cups](https://gramstocups.io/) - Converts cooking weights to US cups by ingredient density across hundreds of pantry items. `Web` · **Price:** Free · **License:** Proprietary.
+- [PSI to Bar Converter](https://psitobar.online/) - Converts PSI and bar using NIST SP 811 constants, with gauge and absolute pressure modes and kPa and MPa results. `Web` · **Price:** Free · **License:** Proprietary.
 
 ### Collections and Other
 
@@ -100,3 +101,4 @@ No entries yet.
 ## Built-in, Search, and Launcher Calculators
 
 No entries yet.
+- 
