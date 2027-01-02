@@ -101,4 +101,4 @@ No entries yet.
 ## Built-in, Search, and Launcher Calculators
 
 No entries yet.
-- 
+-
