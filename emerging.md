@@ -75,6 +75,8 @@ No entries yet.
 
 - [Grams to Cups](https://gramstocups.io/) - Converts cooking weights to US cups by ingredient density across hundreds of pantry items. `Web` · **Price:** Free · **License:** Proprietary.
 
+- [Pascal to Bar Converter](https://pascaltobar.online/) - Converts Pascal to bar using the exact relation 1 bar = 100,000 Pa, with MPa, kPa, hPa, mbar, atm and PSI equivalents and engineering reference tables. `Web` · **Price:** Free · **License:** Proprietary.
+
 ### Collections and Other
 
 - [Altyst Calculators](https://altyst.ai/tools) - Calculates net operating income, commercial loan proceeds against loan-to-value, minimum DSCR and minimum debt yield at once, cap rate, DSCR, cash-on-cash return, gross rent multiplier, and break-even occupancy for income property. `Web` · **Price:** Free · **License:** Proprietary.
