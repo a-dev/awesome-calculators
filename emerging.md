@@ -74,6 +74,7 @@ No entries yet.
 ### Conversion
 
 - [Grams to Cups](https://gramstocups.io/) - Converts cooking weights to US cups by ingredient density across hundreds of pantry items. `Web` · **Price:** Free · **License:** Proprietary.
+-  - [RGB to CMYK Converter](https://rgbtocmyk.org/) - Converts RGB, HEX, and HSL colors to CMYK using calibrated ICC profiles, with gamut warnings for print. `Web` · **Price:** Free · **License:** Proprietary.
 
 ### Collections and Other
 
