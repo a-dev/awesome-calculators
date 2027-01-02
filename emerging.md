@@ -75,6 +75,8 @@ No entries yet.
 
 - [Grams to Cups](https://gramstocups.io/) - Converts cooking weights to US cups by ingredient density across hundreds of pantry items. `Web` · **Price:** Free · **License:** Proprietary.
 
+- [Joule to Calorie Converter](https://jouletocalorie.online/) - Converts joules and calories in both directions across thermochemical, International Table and food kilocalorie standards, showing the formula for each result. `Web` · **Price:** Free · **License:** Proprietary.
+
 ### Collections and Other
 
 - [Altyst Calculators](https://altyst.ai/tools) - Calculates net operating income, commercial loan proceeds against loan-to-value, minimum DSCR and minimum debt yield at once, cap rate, DSCR, cash-on-cash return, gross rent multiplier, and break-even occupancy for income property. `Web` · **Price:** Free · **License:** Proprietary.
